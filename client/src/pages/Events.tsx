@@ -122,11 +122,12 @@ export default function Events() {
         </TabsContent>
 
         <TabsContent value="meetups" className="space-y-6 mt-6" id="meetups">
-          <div className="flex justify-between items-center">
-            <p className="text-muted-foreground">
-              Organize casual gatherings with your neighbors
-            </p>
-            <Dialog>
+          <div className="space-y-4">
+            <div className="flex justify-between items-center">
+              <p className="text-muted-foreground">
+                Organize casual gatherings with your neighbors
+              </p>
+              <Dialog>
               <DialogTrigger asChild>
                 <Button data-testid="button-create-meetup">
                   <Plus className="w-4 h-4 mr-2" />
@@ -169,6 +170,10 @@ export default function Events() {
                 </form>
               </DialogContent>
             </Dialog>
+            </div>
+            <p className="text-sm text-muted-foreground">
+              To get notified of updates on a particular meetup, click the mail icon to set alerts on this conversation to your email.
+            </p>
           </div>
 
           <Separator />
