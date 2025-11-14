@@ -81,9 +81,17 @@ export default function Documents() {
       uploadDate: new Date(2025, 10, 15),
       url: "/documents/minutes-nov-2025.pdf",
     },
+    {
+      id: "10",
+      title: "2025 Annual Budget",
+      category: "Financials",
+      fileType: "pdf",
+      uploadDate: new Date(2024, 11, 1),
+      url: "/documents/budget-2025.pdf",
+    },
   ];
 
-  const categories = ["All", "HOA Documents", "Meeting Minutes"];
+  const categories = ["All", "HOA Documents", "Meeting Minutes", "Financials"];
   const [activeCategory, setActiveCategory] = useState("All");
 
   const filteredDocuments = documents.filter((doc) => {
