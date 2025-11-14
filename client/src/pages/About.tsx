@@ -19,10 +19,15 @@ export default function About() {
             families who value neighborhood connection, outdoor living, and the Colorado lifestyle.
           </p>
           <p className="text-lg leading-relaxed mt-4">
-            Since our establishment, we've maintained a strong commitment to preserving our 
-            neighborhood's character while fostering a welcoming environment for all residents. 
-            Our HOA works together to maintain common areas, organize community events, and ensure 
-            that Stefan Ridge remains a wonderful place to call home.
+            The Stefan Ridge Home Owners Association is administered by a three-person Board of Directors 
+            which is elected annually. We also have an Architectural Control Committee to review and approve 
+            exterior alterations, house colors, fences, and outbuildings. The Association is proud of its 
+            low-key management style and works to foster a sense of community for its residents.
+          </p>
+          <p className="text-lg leading-relaxed mt-4">
+            The Stefan Ridge H.O.A. was formed and mandated by the Covenants that go with the properties 
+            in Stefan Ridge. Membership and dues are mandatory and not optional, and go along with the 
+            property ownership.
           </p>
         </CardContent>
       </Card>
@@ -31,7 +36,7 @@ export default function About() {
         <Card>
           <CardHeader>
             <Home className="w-8 h-8 text-primary mb-2" />
-            <CardTitle>150+ Homes</CardTitle>
+            <CardTitle>90 Homes</CardTitle>
           </CardHeader>
           <CardContent>
             <p className="text-muted-foreground">
@@ -47,7 +52,7 @@ export default function About() {
           </CardHeader>
           <CardContent>
             <p className="text-muted-foreground">
-              Beautiful green spaces and walking trails
+              Beautiful green space, located next to Danny Kendrick Park East and Ralston Creek bike path and walking trail
             </p>
           </CardContent>
         </Card>
@@ -59,7 +64,7 @@ export default function About() {
           </CardHeader>
           <CardContent>
             <p className="text-muted-foreground">
-              Regular events and neighbor meetups year-round
+              We're working towards more regular events and neighbor meetups year-round
             </p>
           </CardContent>
         </Card>
@@ -67,11 +72,11 @@ export default function About() {
         <Card>
           <CardHeader>
             <Calendar className="w-8 h-8 text-secondary mb-2" />
-            <CardTitle>Since 2005</CardTitle>
+            <CardTitle>Since 1990</CardTitle>
           </CardHeader>
           <CardContent>
             <p className="text-muted-foreground">
-              Two decades of community excellence
+              Over three decades of community excellence
             </p>
           </CardContent>
         </Card>
