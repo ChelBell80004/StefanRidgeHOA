@@ -8,59 +8,82 @@ import { Card, CardContent } from "@/components/ui/card";
 export default function Documents() {
   const [searchQuery, setSearchQuery] = useState("");
 
-  // todo: remove mock functionality
   const documents = [
     {
       id: "1",
-      title: "HOA Covenants and Bylaws",
+      title: "Architectural Guidelines",
+      category: "HOA Documents",
+      fileType: "pdf",
+      uploadDate: new Date(2024, 0, 15),
+      url: "/documents/architectural-guidelines.pdf",
+    },
+    {
+      id: "2",
+      title: "Architectural Approval Form",
+      category: "HOA Documents",
+      fileType: "pdf",
+      uploadDate: new Date(2024, 0, 15),
+      url: "/documents/architectural-approval-form.pdf",
+    },
+    {
+      id: "3",
+      title: "Solar Guidelines",
+      category: "HOA Documents",
+      fileType: "pdf",
+      uploadDate: new Date(2024, 0, 15),
+      url: "/documents/solar-guidelines.pdf",
+    },
+    {
+      id: "4",
+      title: "Covenants",
       category: "HOA Documents",
       fileType: "pdf",
       uploadDate: new Date(2024, 0, 15),
       url: "/documents/covenants.pdf",
     },
     {
-      id: "2",
-      title: "Architectural Guidelines",
+      id: "5",
+      title: "Rules",
       category: "HOA Documents",
       fileType: "pdf",
-      uploadDate: new Date(2024, 1, 1),
-      url: "/documents/arch-guidelines.pdf",
-    },
-    {
-      id: "3",
-      title: "Annual Budget 2025",
-      category: "Financial",
-      fileType: "pdf",
-      uploadDate: new Date(2024, 11, 15),
-      url: "/documents/budget-2025.pdf",
-    },
-    {
-      id: "4",
-      title: "March 2025 Board Meeting Minutes",
-      category: "Meeting Minutes",
-      fileType: "pdf",
-      uploadDate: new Date(2025, 2, 20),
-      url: "/documents/minutes-mar-2025.pdf",
-    },
-    {
-      id: "5",
-      title: "Modification Request Form",
-      category: "Forms",
-      fileType: "pdf",
-      uploadDate: new Date(2024, 0, 10),
-      url: "/documents/mod-request.pdf",
+      uploadDate: new Date(2024, 0, 15),
+      url: "/documents/rules.pdf",
     },
     {
       id: "6",
-      title: "Snow Removal Policy",
-      category: "Policies",
+      title: "Bylaws of the Stefan Ridge HOA",
+      category: "HOA Documents",
       fileType: "pdf",
-      uploadDate: new Date(2023, 9, 1),
-      url: "/documents/snow-policy.pdf",
+      uploadDate: new Date(2024, 0, 15),
+      url: "/documents/bylaws.pdf",
+    },
+    {
+      id: "7",
+      title: "Articles of Incorporation",
+      category: "HOA Documents",
+      fileType: "pdf",
+      uploadDate: new Date(2024, 0, 15),
+      url: "/documents/articles-of-incorporation.pdf",
+    },
+    {
+      id: "8",
+      title: "Insurance Declarations",
+      category: "HOA Documents",
+      fileType: "pdf",
+      uploadDate: new Date(2024, 0, 15),
+      url: "/documents/insurance-declarations.pdf",
+    },
+    {
+      id: "9",
+      title: "November 2025 Board Meeting Minutes",
+      category: "Meeting Minutes",
+      fileType: "pdf",
+      uploadDate: new Date(2025, 10, 15),
+      url: "/documents/minutes-nov-2025.pdf",
     },
   ];
 
-  const categories = ["All", "HOA Documents", "Meeting Minutes", "Forms", "Policies", "Financial"];
+  const categories = ["All", "HOA Documents", "Meeting Minutes"];
   const [activeCategory, setActiveCategory] = useState("All");
 
   const filteredDocuments = documents.filter((doc) => {
