@@ -54,8 +54,8 @@ export default function Board() {
       <div className="mt-12 p-6 bg-muted rounded-lg">
         <h2 className="text-2xl font-semibold mb-4">Board Meetings</h2>
         <p className="text-muted-foreground mb-4">
-          Board meetings are held on the third Thursday of each month at 7:00 PM at the 
-          Community Center. All residents are welcome to attend.
+          Board meetings are held quarterly throughout the year. Additionally, there is an 
+          annual meeting each Fall season which all residents are invited to attend.
         </p>
         <p className="text-muted-foreground">
           If you have questions or concerns you'd like addressed at the next meeting, please 
