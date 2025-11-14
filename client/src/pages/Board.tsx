@@ -1,42 +1,38 @@
 import { BoardMemberCard } from "@/components/BoardMemberCard";
-import femaleMember from "@assets/generated_images/Female_board_member_avatar_975ce1c9.png";
-import maleMember from "@assets/generated_images/Male_board_member_avatar_42bb55ac.png";
-import youngFemale from "@assets/generated_images/Young_female_board_member_805d72f7.png";
+import angelaBjerke from "@assets/image_1763156917156.png";
+import bradBell from "@assets/image_1763156805812.png";
 
 export default function Board() {
-  // todo: remove mock functionality
   const boardMembers = [
     {
       id: "1",
-      name: "Jennifer Martinez",
+      name: "Angela Bjerke",
       title: "President",
       email: "president@stefanridge.com",
-      bio: "Jennifer has been a Stefan Ridge resident for 8 years and is passionate about maintaining our community's beautiful Colorado character.",
-      photoUrl: femaleMember,
+      phone: "303-946-5240",
+      bio: "Angela is dedicated to fostering a welcoming and well-maintained community for all Stefan Ridge residents.",
+      photoUrl: angelaBjerke,
     },
     {
       id: "2",
-      name: "Robert Thompson",
+      name: "Open Position",
       title: "Vice President",
-      email: "vp@stefanridge.com",
-      bio: "Robert brings 15 years of HOA management experience and loves organizing community events.",
-      photoUrl: maleMember,
+      isOpen: true,
     },
     {
       id: "3",
-      name: "Emily Chen",
-      title: "Treasurer",
-      email: "treasurer@stefanridge.com",
-      bio: "Emily ensures our community's finances are well-managed and transparent for all residents.",
-      photoUrl: youngFemale,
+      name: "Brad Bell",
+      title: "Corporate Secretary",
+      email: "secretary@stefanridge.com",
+      phone: "412-260-4719",
+      bio: "Brad keeps our community informed with detailed meeting minutes and regular communications.",
+      photoUrl: bradBell,
     },
     {
       id: "4",
-      name: "Michael Rodriguez",
-      title: "Secretary",
-      email: "secretary@stefanridge.com",
-      bio: "Michael keeps our community informed with detailed meeting minutes and regular communications.",
-      photoUrl: maleMember,
+      name: "Open Position",
+      title: "Treasurer",
+      isOpen: true,
     },
   ];
 

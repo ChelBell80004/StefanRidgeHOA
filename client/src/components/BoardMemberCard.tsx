@@ -1,17 +1,43 @@
-import { Mail } from "lucide-react";
+import { Mail, Phone, UserPlus } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 
 interface BoardMemberCardProps {
   name: string;
   title: string;
-  email: string;
+  email?: string;
+  phone?: string;
   bio?: string;
   photoUrl?: string;
+  isOpen?: boolean;
 }
 
-export function BoardMemberCard({ name, title, email, bio, photoUrl }: BoardMemberCardProps) {
+export function BoardMemberCard({ name, title, email, phone, bio, photoUrl, isOpen }: BoardMemberCardProps) {
+  if (isOpen) {
+    return (
+      <Card data-testid={`card-board-member-open-${title.toLowerCase().replace(/\s+/g, '-')}`}>
+        <CardHeader>
+          <div className="flex flex-col items-center text-center gap-3">
+            <div className="w-24 h-24 rounded-full bg-muted flex items-center justify-center">
+              <UserPlus className="w-12 h-12 text-muted-foreground" />
+            </div>
+            <div>
+              <CardTitle data-testid="text-member-name">{title}</CardTitle>
+              <Badge variant="secondary" className="mt-2">Open Position</Badge>
+            </div>
+          </div>
+        </CardHeader>
+        <CardContent>
+          <p className="text-sm text-center text-muted-foreground" data-testid="text-open-position">
+            Interested in serving on the HOA board? Contact us to learn more about this volunteer opportunity.
+          </p>
+        </CardContent>
+      </Card>
+    );
+  }
+
   return (
     <Card data-testid={`card-board-member-${name.toLowerCase().replace(/\s+/g, '-')}`}>
       <CardHeader>
@@ -32,15 +58,30 @@ export function BoardMemberCard({ name, title, email, bio, photoUrl }: BoardMemb
         {bio && (
           <p className="text-sm text-center" data-testid="text-member-bio">{bio}</p>
         )}
-        <Button 
-          variant="outline" 
-          className="w-full" 
-          onClick={() => window.location.href = `mailto:${email}`}
-          data-testid="button-email-member"
-        >
-          <Mail className="w-4 h-4 mr-2" />
-          Contact
-        </Button>
+        <div className="space-y-2">
+          {email && (
+            <Button 
+              variant="outline" 
+              className="w-full" 
+              onClick={() => window.location.href = `mailto:${email}`}
+              data-testid="button-email-member"
+            >
+              <Mail className="w-4 h-4 mr-2" />
+              Email
+            </Button>
+          )}
+          {phone && (
+            <Button 
+              variant="outline" 
+              className="w-full" 
+              onClick={() => window.location.href = `tel:${phone}`}
+              data-testid="button-phone-member"
+            >
+              <Phone className="w-4 h-4 mr-2" />
+              {phone}
+            </Button>
+          )}
+        </div>
       </CardContent>
     </Card>
   );
