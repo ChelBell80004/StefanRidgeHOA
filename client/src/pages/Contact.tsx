@@ -44,34 +44,16 @@ export default function Contact() {
               Contact Information
             </CardTitle>
           </CardHeader>
-          <CardContent className="space-y-4">
+          <CardContent>
             <div>
               <h3 className="font-semibold mb-1">General Inquiries</h3>
               <a 
-                href="mailto:info@stefanridge.com" 
+                href="mailto:hoa@stefanridgehoa.com" 
                 className="text-primary hover:underline"
                 data-testid="link-email-general"
               >
-                info@stefanridge.com
+                hoa@stefanridgehoa.com
               </a>
-            </div>
-            <div>
-              <h3 className="font-semibold mb-1">HOA President</h3>
-              <a 
-                href="mailto:president@stefanridge.com" 
-                className="text-primary hover:underline"
-                data-testid="link-email-president"
-              >
-                president@stefanridge.com
-              </a>
-            </div>
-            <div>
-              <h3 className="font-semibold mb-1">Mailing Address</h3>
-              <p className="text-muted-foreground">
-                Stefan Ridge HOA<br />
-                P.O. Box 12345<br />
-                Arvada, CO 80001
-              </p>
             </div>
           </CardContent>
         </Card>
@@ -118,7 +100,6 @@ export default function Contact() {
                     <SelectItem value="maintenance">Maintenance</SelectItem>
                     <SelectItem value="events">Events</SelectItem>
                     <SelectItem value="policies">Policies</SelectItem>
-                    <SelectItem value="landscaping">Landscaping</SelectItem>
                     <SelectItem value="other">Other</SelectItem>
                   </SelectContent>
                 </Select>
